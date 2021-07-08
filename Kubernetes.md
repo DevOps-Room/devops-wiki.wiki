@@ -5,7 +5,6 @@
 
 
 * On Master Server
-***
 
 > **1. ECTD**
 
@@ -33,7 +32,6 @@ It runs a number of distinct controller processes in the background to regulate 
 The API server is the central management entity that receives REST requests for modifications, serving as a front-end to control cluster. Moreover, this is the only thing that communicates with Etcd cluster, making sure that data is stored in Etcd.
 
 * On Worker Node
-***
 
 > **5. Kubelet**
 
@@ -42,7 +40,7 @@ Kubelet ensures that all containers in the node are running and are in a healthy
 > **6. Kube Proxy**
 It acts as a network proxy and a load balancer. Additionally, it forwards the request to the correct pods across isolated networks in a cluster.
 
-**_______________________________________________________________________________________________________________________________________**
+***
 
 > **7. YAML File**
 
