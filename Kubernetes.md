@@ -66,6 +66,8 @@ apiversion & kind
 
 `$ kubectl run mynginxpod --image=nginx --dry-run=client -o yaml > nginx.yaml` : To create simple yaml file with nginx
 
+`$ kubectl edit pod <podnam>` : To edit the pod lively
+
 
 
 
