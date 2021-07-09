@@ -68,7 +68,7 @@ apiversion & kind
 
 `$ kubectl edit pod <podnam>` : To edit the pod lively
 
-> ** Specific Commands **
+> _**Specific Commands**_
 
 `$ kubectl get replicationcontroller` : To get the replication controller list
 
