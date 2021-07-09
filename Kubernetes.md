@@ -56,6 +56,10 @@ apiversion & kind
 
 > **Basic Commands**
 
+`$ kubectl create -f <filename.yaml>` : To create the resource using the file
+
+`$ kubectl apply -f <filename.yaml>` : To update the resource deployment
+
 `$ kubectl get pods`
 
 `$ kubectl describe pod <podID/Name` : To get the ful details about pod 
@@ -68,9 +72,16 @@ apiversion & kind
 
 `$ kubectl edit pod <podnam>` : To edit the pod lively
 
-> _**Specific Commands**_
+> _**Replicaset**_
 
-`$ kubectl get replicationcontroller` : To get the replication controller list
+`$ kubectl get replicaset` : To list the replicaset
+
+`$ kubectl delete replicaset <replicaset name>` : 
+
+`$ kubectl replace -f <filename.ymal>` : To update or replace the replicaset (It wont change the existing ymal file value)
+
+`$ kubectl scale -replicas=6 <file.yaml>` : To scale up the replicaset (It wont change the existing ymal file value)
+
 
 
 
@@ -84,6 +95,11 @@ apiversion & kind
 
 
 **_______________________________________________________________________________________________________________________________________**
+
+
+Selectors & Labels 
+
+Labes are identification for the resource, and selectors will help to choose the right labelad resource
 
 
 
