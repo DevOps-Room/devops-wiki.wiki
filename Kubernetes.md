@@ -24,7 +24,7 @@ It runs a number of distinct controller processes in the background to regulate 
    
    * Replication Controller
    
-   It is responsible to check and monitor replication sets 
+   It is responsible to check and monitor replication sets, Replication controller is now replaced with replica set.
 
 
 > **4. Kube API Server**
@@ -54,7 +54,7 @@ apiversion & kind
 
 ***
 
-> **Important Commands**
+> **Basic Commands**
 
 `$ kubectl get pods`
 
@@ -67,6 +67,10 @@ apiversion & kind
 `$ kubectl run mynginxpod --image=nginx --dry-run=client -o yaml > nginx.yaml` : To create simple yaml file with nginx
 
 `$ kubectl edit pod <podnam>` : To edit the pod lively
+
+> ** Specific Commands **
+
+`$ kubectl get replicationcontroller` : To get the replication controller list
 
 
 
