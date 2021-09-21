@@ -84,6 +84,9 @@ apiversion & kind
 
 
 
+Read it : [Kubernetes-Deployment](https://wkrzywiec.medium.com/deployment-of-multiple-apps-on-kubernetes-cluster-walkthrough-e05d37ed63d1)
+
+
 
 
 
