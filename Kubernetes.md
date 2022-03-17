@@ -99,12 +99,19 @@ Read it : [Kubernetes-Deployment](https://wkrzywiec.medium.com/deployment-of-mul
 
 
 
-**_______________________________________________________________________________________________________________________________________**
+***
 
 
 Selectors & Labels 
 
 Labes are identification for the resource, and selectors will help to choose the right labelad resource
+
+
+***
+
+### Video References 
+
+Vedeo No 20 - Pods with Yaml  : It teach the yaml file configuration
 
 
 
