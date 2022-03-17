@@ -68,6 +68,8 @@ apiversion & kind
 
 `$ kubectl delete pod webapp` : To Delete the pod
 
+`$ kubectl run nginx --image nginx` : To simply run a pod into cluster
+
 `$ kubectl run mynginxpod --image=nginx --dry-run=client -o yaml > nginx.yaml` : To create simple yaml file with nginx
 
 `$ kubectl edit pod <podnam>` : To edit the pod lively
